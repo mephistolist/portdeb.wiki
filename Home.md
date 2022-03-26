@@ -33,9 +33,9 @@ deb http://ftp.de.debian.org/debian sid main non-free contrib</pre>
 
 <h2><p>You will just need to make new lines starting with deb-src:</p></h2>
 
-$ sudo grep '^deb-src' /etc/apt/sources.list<br>
-deb-src http://deb.debian.org/debian/ sid main non-free contrib<br>
-deb-src http://ftp.de.debian.org/debian sid main non-free contrib<br>
+<pre>$ sudo grep '^deb-src' /etc/apt/sources.list
+deb-src http://deb.debian.org/debian/ sid main non-free contrib
+deb-src http://ftp.de.debian.org/debian sid main non-free contrib</pre>
 
 <h2>Dependency Errors</h2>
 
