@@ -19,17 +19,17 @@ This section is for documenting information regarding common issues. Whenever po
 
 <h2>Source Repository Errors</h2>
 <p>When getting started you may encounter an error that source repositories are not enabled:</p></strong>
-$ sudo portdeb -a foo<br>
-Reading package lists... Done<br>
-E: You must put some 'deb-src' URIs in your sources.list<br>
-Try 'apt search foo'<br><br>
+<pre>$ sudo portdeb -a foo
+Reading package lists... Done
+E: You must put some 'deb-src' URIs in your sources.list
+Try 'apt search foo'
 </pre></p>
 
 <p><strong>As the output suggests, lines starting with deb-src will need to be added to your repositories. If you have repos like the following:</strong></p>
 	
-$ sudo grep '^deb ' /etc/apt/sources.list<br>
-deb http://deb.debian.org/debian/ sid main non-free contrib<br>
-deb http://ftp.de.debian.org/debian sid main non-free contrib<br>
+<pre>$ sudo grep '^deb ' /etc/apt/sources.list
+deb http://deb.debian.org/debian/ sid main non-free contrib
+deb http://ftp.de.debian.org/debian sid main non-free contrib</pre>
 
 <h2><p><strong>You will just need to make new lines starting with deb-src:</strong></p></h2>
 
