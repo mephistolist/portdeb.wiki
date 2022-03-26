@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="UTF-8">
 <meta name="description" content="Portdeb - A ports-like system for Debian"><meta name="keywords" content="Portdeb, portdeb, Debian, Ports, Source Code"><meta name="author" content="Idi Amin Dada"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
-<body><strong><h2><br>
+<body><h2><br>
 <center>Introduction<br><br>
 
 This section is for documenting information regarding common issues. Whenever possible, we will include detailed instructions for fixing an issue. However, certain circumstances may be outside our control and require contacting another vendor. We will document the vendor(s) in question where applicable. For now this section will serve as a mini wiki for Portdeb.
@@ -14,24 +14,24 @@ This section is for documenting information regarding common issues. Whenever po
  3.CFLAGS And Problematic Variables ...........................Updated 3/16/22 
  4.LD_PRELOAD .................................................Updated 3/16/22 
  5.CPU And Memory .............................................Updated 3/16/22 
- 6.Reporting New Issues .......................................Updated 3/25/22
+ 6.Reporting New Issues, Contacting & Support .................Updated 3/25/22
 </pre></h3>
 
 <h2>Source Repository Errors</h2>
-<p>When getting started you may encounter an error that source repositories are not enabled:</p></strong>
+<p>When getting started you may encounter an error that source repositories are not enabled:</p>
 <pre>$ sudo portdeb -a foo
 Reading package lists... Done
 E: You must put some 'deb-src' URIs in your sources.list
 Try 'apt search foo'
 </pre></p>
 
-<p><strong>As the output suggests, lines starting with deb-src will need to be added to your repositories. If you have repos like the following:</strong></p>
+<p>As the output suggests, lines starting with deb-src will need to be added to your repositories. If you have repos like the following:</p>
 	
 <pre>$ sudo grep '^deb ' /etc/apt/sources.list
 deb http://deb.debian.org/debian/ sid main non-free contrib
 deb http://ftp.de.debian.org/debian sid main non-free contrib</pre>
 
-<h2><p><strong>You will just need to make new lines starting with deb-src:</strong></p></h2>
+<h2><p>You will just need to make new lines starting with deb-src:</p></h2>
 
 $ sudo grep '^deb-src' /etc/apt/sources.list<br>
 deb-src http://deb.debian.org/debian/ sid main non-free contrib<br>
@@ -74,5 +74,5 @@ LDFLAGS</pre>
 
 <p>Normally CPU and memory are never a problem with portdeb. However, with software that is very complex and requires more resources to be built, this can be an issue. So far we have only observed this when building Firefox or Chromium. You may increase the CPU or memory on your device or vm to resolve this. Or you may reach out to the package maintainer about this issue. It should go without saying, issues like this are out of our control.</p>
 
-<h2>Reporting New Issues & Contact</h2>
+<h2>Reporting New Issues, Contact & Support</h2>
 <p>Should you have a new issue concerning this software you may report it here on github or try our <a href="https://discord.gg/UkKuEPPMba">discord</a>.</p>
