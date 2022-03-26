@@ -57,7 +57,7 @@ LDFLAGS</pre>
 
 <p>To check if these varibles have been set you may check them by echoing them to the terminal:</p>
 
-<pre>$ echo $CFLAGS<br>
+<pre>$ echo $CFLAGS
 -march=native -g -O2 -pipe -fpic -fPIE -D_FORTIFY_SOURCE=2 -s</pre>
 
 <p>If you experience failures building an application you can clear these variables by overwriting with empty space like so:</p>
