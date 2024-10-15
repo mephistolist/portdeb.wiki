@@ -75,4 +75,4 @@ LDFLAGS</pre>
 <p>Normally CPU and memory are never a problem with portdeb. However, with software that is very complex and requires more resources to be built, this can be an issue. So far we have only observed this when building Firefox or Chromium. You may increase the CPU or memory on your device or vm to resolve this. Or you may reach out to the package maintainer about this issue. It should go without saying, issues like this are out of our control.</p>
 
 <h2>Reporting New Issues, Contact & Support</h2>
-<p>Should you have a new issue concerning this software you may report it here on github or try our <a href="https://discord.gg/UkKuEPPMba">discord</a>.</p>
+<p>Should you have a new issue concerning this software please report it here on github.</p>
